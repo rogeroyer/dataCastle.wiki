@@ -469,5 +469,7 @@ fillna(value=None, method=None, axis=0) 中的 value 参数除了基本类型外
 前面有个点一直没讲，结果整篇示例写下来发现还挺重要的。就是 Series 和 DataFrame 对象的方法中，凡是会对数组作出修改并返回一个新数组的，往往都有一个 replace=False 的可选参数。如果手动设定为 True，那么原数组就可以被替换。
 
 Reference page : http://www.open-open.com/lib/view/open1402477162868.html
+
 feature project:http://www.cnblogs.com/jasonfreak/p/5448385.html
+
 pivot_table detail:http://python.jobbole.com/81212/
