@@ -6,6 +6,5 @@
 - http://blog.csdn.net/sb19931201/article/details/52577592
 
 #### [xgboost](https://cran.r-project.org/web/packages/xgboost/xgboost.pdf)
-'''python
-http://blog.csdn.net/zc02051126/article/details/46771793#数据接口
-'''
+
+'http://blog.csdn.net/zc02051126/article/details/46771793#数据接口'
