@@ -4,3 +4,5 @@
 - http://blog.csdn.net/hb707934728/article/details/70739382
 
 - http://blog.csdn.net/sb19931201/article/details/52577592
+
+#### [xgboost](https://cran.r-project.org/web/packages/xgboost/xgboost.pdf)
