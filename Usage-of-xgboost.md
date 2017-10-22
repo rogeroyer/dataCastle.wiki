@@ -1,0 +1,6 @@
+###xgboost使用教程
+- http://blog.csdn.net/u010414589/article/details/51153310
+
+- http://blog.csdn.net/hb707934728/article/details/70739382
+
+- http://blog.csdn.net/sb19931201/article/details/52577592
