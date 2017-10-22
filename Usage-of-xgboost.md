@@ -6,5 +6,8 @@
 - http://blog.csdn.net/sb19931201/article/details/52577592
 
 #### [xgboost](https://cran.r-project.org/web/packages/xgboost/xgboost.pdf)
-
-'http://blog.csdn.net/zc02051126/article/details/46771793#数据接口'
+- 参考blog
+`data = np.random.rand(5, 10)  # 5 entities, each contains 10 features`
+`label = np.random.randint(2, size=5)  # binary target`
+`dtrain = xgb.DMatrix(data, label=label)`
+`print(dtrain)`
