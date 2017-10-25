@@ -5,10 +5,16 @@
 
 - http://blog.csdn.net/sb19931201/article/details/52577592
 
-#### [xgboost](https://cran.r-project.org/web/packages/xgboost/xgboost.pdf)
+#### [xgboost pdf documents](https://cran.r-project.org/web/packages/xgboost/xgboost.pdf)
 - 参考blog
 
 `data = np.random.rand(5, 10)  # 5 entities, each contains 10 features`
 `label = np.random.randint(2, size=5)  # binary target`
 `dtrain = xgb.DMatrix(data, label=label)`
 `print(dtrain)`
+
+#### [xgboost official documents](http://xgboost.readthedocs.io/en/latest/parameter.html)
+
+#### [another site](https://www.analyticsvidhya.com/blog/2016/03/complete-guide-parameter-tuning-xgboost-with-codes-python/)
+
+#### [chinese blog](http://blog.csdn.net/u010657489/article/details/51952785)
