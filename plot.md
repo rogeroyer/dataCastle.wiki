@@ -9,3 +9,5 @@
 * ylabel	纵坐标的文字说明
 * title	标题
 * show	绘图
+
+- infered page:http://www.cnblogs.com/jasonfreak/p/5441512.html
