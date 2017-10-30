@@ -18,3 +18,5 @@
 #### [another site](https://www.analyticsvidhya.com/blog/2016/03/complete-guide-parameter-tuning-xgboost-with-codes-python/)
 
 #### [chinese blog](http://blog.csdn.net/u010657489/article/details/51952785)
+
+#### [xgboost调参教程](http://blog.csdn.net/wzmsltw/article/details/50994481)
