@@ -21,7 +21,7 @@ clf = xgb.XGBClassifier(
 )
 
 #### [infered site](http://xgboost.readthedocs.io/en/latest/python/python_api.html)
-
+#### [infered site two](http://skyhigh233.com/blog/2016/12/03/para-tune-xgboost/)
 Scikit-Learn API
 
 Scikit-Learn Wrapper interface for XGBoost.
