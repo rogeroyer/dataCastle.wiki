@@ -14,3 +14,7 @@
 - [TF-IDF](https://zhuanlan.zhihu.com/p/27330205)
 
 - [jieba](https://pypi.python.org/pypi/jieba/)
+
+- [siteone](https://flystarhe.github.io/2016/08/15/textrank/)
+
+- [sitetwo](http://www.letiantian.me/2014-12-01-text-rank/)
