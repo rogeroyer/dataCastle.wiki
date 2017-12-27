@@ -12,3 +12,4 @@
 > import lightgbm
 
 ### [参考网站](http://blog.csdn.net/weixin_38569817/article/details/78808535)
+### [LightGBM调参](https://zhuanlan.zhihu.com/p/27916208)
