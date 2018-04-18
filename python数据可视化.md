@@ -20,3 +20,5 @@ ax = fig.add_subplot(224)  # 坐标2-2 #
 ax.boxplot(df['Weight'])
 plt.show()
 ```
+
+- [matplotlib教程](https://www.jianshu.com/p/aa4150cf6c7f)
