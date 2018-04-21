@@ -16,4 +16,4 @@
     - list.remove(obj)：移除列表中某个值的第一个匹配项
     - list.reverse()：反向列表中元素
     - list.sort([func])：对原列表进行排序
-    - 字符串连接: + 
+    - 两个list连接: + 
