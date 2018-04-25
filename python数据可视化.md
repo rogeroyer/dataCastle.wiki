@@ -22,3 +22,5 @@ plt.show()
 ```
 
 - [matplotlib教程](https://www.jianshu.com/p/aa4150cf6c7f)
+
+- [seaborn教程](http://seaborn.pydata.org/api.html)
