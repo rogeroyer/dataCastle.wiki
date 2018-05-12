@@ -122,3 +122,4 @@ print 'F1 score is :'+str(f1_score)
 - 只具备参考的价值，并不是所有模型所有数据效果都如此
 - https://blog.csdn.net/zhouwenyuan1015/article/details/77481184
 - http://lightgbm.apachecn.org/cn/latest/Parameters.html
+- http://xgboost.readthedocs.io/en/latest/python/python_api.html
