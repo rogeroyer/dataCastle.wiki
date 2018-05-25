@@ -123,3 +123,4 @@ print 'F1 score is :'+str(f1_score)
 - https://blog.csdn.net/zhouwenyuan1015/article/details/77481184
 - http://lightgbm.apachecn.org/cn/latest/Parameters.html
 - http://xgboost.readthedocs.io/en/latest/python/python_api.html
+- https://www.cnblogs.com/xinping-study/p/6807190.html
