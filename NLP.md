@@ -38,3 +38,6 @@
 - [互联网时代的社会语言学：基于SNS的文本数据挖掘](http://www.matrix67.com/blog/archives/5044)
 
 - [使用TextRank算法为文本生成关键字和摘要](http://www.letiantian.me/2014-12-01-text-rank/)
+
+### Word2Vec
+- http://www.samyzaf.com/ML/nlp/nlp.html
