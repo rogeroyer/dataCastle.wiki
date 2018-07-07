@@ -22,3 +22,5 @@
 #### [xgboost调参教程](http://blog.csdn.net/wzmsltw/article/details/50994481)
 
 ### [XGboost analyse](http://www.52cs.org/?p=429)
+
+### [XGBoost官方文档（参数设置）](https://xgboost.readthedocs.io/en/latest//parameter.html#)
