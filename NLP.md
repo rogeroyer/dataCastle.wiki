@@ -41,3 +41,6 @@
 
 ### Word2Vec
 - http://www.samyzaf.com/ML/nlp/nlp.html
+
+### doc2vec
+- http://www.lanceyan.com/tech/arch/simhash_hamming_distance_similarity.html
