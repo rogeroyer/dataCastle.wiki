@@ -11,3 +11,4 @@ My wiki collect documents and tutorials from website, it's helpful and essential
    - [official document](https://keras.io/zh/getting-started/sequential-model-guide/)
    - [cnblog](http://www.cnblogs.com/lc1217/p/7132364.html)
    - [keras china](http://keras-cn.readthedocs.io/en/latest/)
+   - [莫烦python](https://morvanzhou.github.io/tutorials/machine-learning/keras/2-4-RNN-classifier/)
