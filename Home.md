@@ -7,4 +7,7 @@ My wiki collect documents and tutorials from website, it's helpful and essential
 - [pandas notebook](http://nbviewer.jupyter.org/github/Sai628/jupyter-notebook/blob/master/Python/000_pandas-tutorial.ipynb)
 - [networkx notebook](http://nbviewer.jupyter.org/github/Sai628/jupyter-notebook/blob/master/Python/001_networkx-tutorial.ipynb)
 - [hash table](http://www.cnblogs.com/dolphin0520/archive/2012/09/28/2700000.html)
-- [keras guide](https://keras.io/zh/getting-started/sequential-model-guide/)
+- keras guide
+   - [official document](https://keras.io/zh/getting-started/sequential-model-guide/)
+   - [cnblog](http://www.cnblogs.com/lc1217/p/7132364.html)
+   - [keras china](http://keras-cn.readthedocs.io/en/latest/)
