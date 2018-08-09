@@ -44,3 +44,12 @@
 
 ### doc2vec
 - http://www.lanceyan.com/tech/arch/simhash_hamming_distance_similarity.html
+
+### text-cnn 文本分类
+- http://www.cnblogs.com/ansang/p/9010370.html
+
+### cnn 人脸关键点检测
+- http://www.cnblogs.com/ansang/p/8431744.html
+
+### LSTM 理解
+- http://www.cnblogs.com/ansang/p/9002014.html
