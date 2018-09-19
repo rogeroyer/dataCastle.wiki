@@ -53,3 +53,5 @@
 
 ### LSTM 理解
 - http://www.cnblogs.com/ansang/p/9002014.html
+
+### [MicroTokenizer](https://github.com/howl-anderson/MicroTokenizer)
