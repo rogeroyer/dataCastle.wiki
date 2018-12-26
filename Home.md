@@ -15,3 +15,6 @@ My wiki collect documents and tutorials from website, it's helpful and essential
 - [LogisticRegression](https://tech.meituan.com/intro_to_logistic_regression.html)
 
 - [seq2seq](https://github.com/wizardforcel/data-science-notebook/blob/master/dl/%E4%BB%8E_Seq2seq_%E5%88%B0_Attention_%E6%A8%A1%E5%9E%8B%E5%88%B0_Self_Attention%EF%BC%88%E4%BA%8C%EF%BC%89.md)
+
+
+- [Visualization](https://www.machinelearningplus.com/plots/top-50-matplotlib-visualizations-the-master-plots-python/)
